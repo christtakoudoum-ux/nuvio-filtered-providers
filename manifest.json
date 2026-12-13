@@ -1,0 +1,4732 @@
+{
+  "name": "Christ Filtered Providers (EN/FR)",
+  "version": "1.0.1",
+  "scrapers": [
+    {
+      "id": "allanime",
+      "name": "AllAnime",
+      "description": "AllAnime - Anime and Manga content streaming",
+      "version": "1.0.0",
+      "author": "",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/allanime.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/DwpqLJWV/allanime.png",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "4KHDHub direct links",
+      "version": "1.0.3",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/4khdhub.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.click&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "1shows",
+      "name": "1Shows",
+      "description": "1Shows- Movies | Series in 4k, 1080p, 720p & 480p",
+      "version": "1.0.0",
+      "author": "A2R14N - Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/1shows.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/9fDVBvn5/1shows.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "allwish",
+      "name": "\ud83c\udf1f All-Wish",
+      "description": "All-Wish TV episodes via All-Wish servers",
+      "version": "1.0.1",
+      "author": "Kabir",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/allwish.js",
+      "enabled": true,
+      "hasSettings": true,
+      "limited": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/WpFW45WQ/allwish.png",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "animekai",
+      "name": "AnimeKai",
+      "description": "AnimeKai TV episodes via AnimeKai servers",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animekai.js",
+      "enabled": true,
+      "hasSettings": true,
+      "limited": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/MKJd7fy7/animekai.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "description": "AniZone high-quality anime streaming with multi-audio and soft subtitles",
+      "version": "1.0.2",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/anizone.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://anizone.to/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "anikototv",
+      "name": "AnikotoTV",
+      "description": "Anime provider for AnikotoTV.to via Mapper API + Native Extractor",
+      "version": "1.0.5",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/anikototv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://i.postimg.cc/JhL3HBR4/anikototv.png",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "anidb",
+      "name": "AniDB",
+      "description": "Subbed and dubbed anime from AniDB.",
+      "version": "1.0.0",
+      "author": "Nuvio Team (ChillPill)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/anidb.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/rmMzZ45K/anidb.png",
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko"
+      ]
+    },
+    {
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "description": "Watch anime online free in HD with fast streaming servers. Stream latest anime episodes and movies daily",
+      "version": "1.0.1",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animepahe.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://i.postimg.cc/c4ZBGNNs/animepahe.png",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "description": "AnimeSalt anime streaming with multi-language audio (Hindi, Tamil, Telugu, English) and high-quality direct HLS streams",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animesalt.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "animedekho",
+      "name": "AnimeDekho",
+      "description": "AnimeDekho streaming anime series and movies with Hindi dub, multi-audio and high-speed multi-server support",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animedekho.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animedekho.app&sz=128",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "animetsu",
+      "name": "Animetsu",
+      "description": "Lightning fast sub & dub anime streams via Animetsu",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animetsu.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/0Q3DvLx7/animetsu.png",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "animeworld",
+      "name": "\ud83d\udde1\ufe0f AnimeWorld",
+      "description": "Watch AnimeWorld India",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animeworld.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/wxD6rVKX/animeworld.png",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "anime-sama",
+      "name": "\ud83d\udc0d Anime-Sama",
+      "description": "Watch AnimeSama France",
+      "version": "1.1.27",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/anime-sama.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://i.postimg.cc/tgYt2pYG/animesama.png",
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "allmovieland",
+      "name": "AllMovieLand",
+      "description": "AllMovieLand streaming provider with multi-language support",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/allmovieland.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/hhWqkVQs/allmovieland.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "animezey",
+      "name": "AnimeZeY",
+      "description": "Movies via AnimeZeY, indexed by TMDB",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/animezey.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/RVTy2djk/ainimezey.png",
+      "contentLanguage": [
+        "en",
+        "pt"
+      ]
+    },
+    {
+      "id": "desiflix",
+      "name": "DesiFlix",
+      "description": "Bollywood, Hollywood, and South Indian movies, in Dual Language",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/desiflix.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/Vvs4fmwM/desiflix.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "castle",
+      "name": "\ud83c\udff0 Castle",
+      "description": "Multi Lang provider",
+      "version": "2.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/castle.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/0NvGzFyK/castle.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "Cineby",
+      "name": "Cineby",
+      "description": "Multi-server movie and TV streaming \u2014 4K/1080p/720p from Videasy network without subtitles",
+      "version": "1.9.2",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/cineby.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/dV1HWbqX/cineby.png",
+      "contentLanguage": [
+        "ar",
+        "en"
+      ]
+    },
+    {
+      "id": "cinefreak",
+      "name": "CineFreak",
+      "description": "Direct MKV streams from cinefreak.nl",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/cinefreak.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://i.postimg.cc/rpDB2284/cinefreak.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "moonflix",
+      "name": "MoonFlix",
+      "description": "Bollywood, Hollywood, South Indian Movies & Series",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/moonflix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://i.postimg.cc/90dVRJJq/moonflix.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "cinemacity",
+      "name": "CinemaCity",
+      "description": "Multi Language Provider",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/cinemacity.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/XYjKhS3b/cinemacity.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ar"
+      ]
+    },
+    {
+      "id": "ctgmovies",
+      "name": "CTGMovies",
+      "description": "English | Hindi Movies",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/ctgmovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://i.postimg.cc/jSQmk9B3/ctgmovies.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "dahmermovies",
+      "name": "Dahmermovies",
+      "description": "1080p Movies from Dahmermovies",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/dahmermovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/hGt3dV6Z/dhamermovies.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "dahmermovies-tv",
+      "name": "Dahmermovies-TV",
+      "description": "Only works on Android TV",
+      "version": "1.0.1",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/dahmermovies-4k.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/hGt3dV6Z/dhamermovies.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "dooflix",
+      "name": "DooFlix",
+      "description": "Fast streaming provider with direct TMDB integration",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/dooflix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/59H1DmRk/dooflix.png",
+      "contentLanguage": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "id": "fibwatch",
+      "name": "FibWatch",
+      "description": "FibWatch movie and TV streams with episode selection",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/fibwatch.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "hi",
+        "bn",
+        "en"
+      ]
+    },
+    {
+      "id": "goated",
+      "name": "\ud83d\udc10 Goated",
+      "description": "4K \u2022 1080p Movies & Series in Multi Language",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/goated.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/qqsfgS0F/goated.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "id": "gramcinema",
+      "name": "GramCinema",
+      "description": "Streams in Multi Lang from Bollywood.eu.org. Requires Cookie Token.",
+      "version": "1.0.0",
+      "author": "Xyr0nX \u2022 =[D3adly]=",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/gramcinema.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/WbNPW7Jv/gramcinema.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "ru"
+      ]
+    },
+    {
+      "id": "hdghartv",
+      "name": "HDGharTV",
+      "description": "HDGhar TV allows users to watch movies, TV shows and web series in English & Hindi.",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/hdghartv.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/761WVpJS/hdghartv.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "limited": false
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "Direct links from HDHub4u with high-speed download support",
+      "version": "1.1.1",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo&sz=128",
+      "contentLanguage": [
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/hianime.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/13SYJPTx/hianime.png",
+      "contentLanguage": [
+        "ja",
+        "en"
+      ]
+    },
+    {
+      "id": "hindmoviez",
+      "name": "HindMoviez",
+      "description": "HindMoviez - Hindi & English Movies and Series (480p / 720p / 1080p / 4K)",
+      "version": "1.0.1",
+      "author": "Sanchit (@S4NCHITT) \u2014 Murph's Streams",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/hindmoviez.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/5t55Csm4/hindmoviez.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "kurage",
+      "name": "Kurage",
+      "description": "Kurage.live anime streaming with tRPC API and multi-server proxy support",
+      "version": "1.0.0",
+      "author": "Paregi12",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/kurage.js",
+      "enabled": true,
+      "hasSettings": true,
+      "resources": [
+        "stream"
+      ],
+      "formats": [
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/3N2V7pHc/kurage.png",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "MovieBox streaming with multiple language support (DASH + MP4)",
+      "version": "1.2.3",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/moviebox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mpd"
+      ],
+      "logo": "https://moviebox.ph/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hin",
+        "tam",
+        "tel"
+      ]
+    },
+    {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "description": "MovieBlast - Hindi, Tamil, Telugu & English Movies/Series with multi-quality streams",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/movieblast.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/qqkLSyhN/movieblast.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive streaming with HubCloud and Google Drive extraction",
+      "version": "3.0.1",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=moviesdrives.my&sz=128",
+      "contentLanguage": [
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "description": "Movie and TV show streams from MoviesMod with multiple quality options",
+      "version": "1.0.1",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/moviesmod.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=moviesmod.farm&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "movieshunt",
+      "name": "\ud83c\udfac MoviesHunt",
+      "description": "Hollywood & Bollywood Movies in Multi Language",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/movieshunt.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/3Rc34LJj/movieshunt.png",
+      "contentLanguage": [
+        "hi",
+        "en"
+      ]
+    },
+    {
+      "id": "movies4u",
+      "name": "Movies4u",
+      "description": "Hollywood, Bollywood movies including web series, & Hindi dubbed movies in HD quality",
+      "version": "1.0.2",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/movies4u.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/J0QG1QhQ/movies4u.jpg",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta"
+      ]
+    },
+    {
+      "id": "movix",
+      "name": "Movix VF",
+      "description": "Movies and TV series in English & French (dubbed/subtitled)",
+      "version": "1.0.0",
+      "author": "wooodyhood",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/movix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/XYrPQm87/movix.png",
+      "contentLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "nakios",
+      "name": "Nakios",
+      "description": "Mainly French, Some English & 4K Quality",
+      "version": "3.8.2",
+      "author": "Wooodyhood",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/nakios.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/nLwY1pJB/nakios.png",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ]
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "description": "Streaming links from netmirror.",
+      "version": "1.0.10",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/netmirror.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://net22.cc/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "persianstremio",
+      "name": "\ud83c\udf38 PersianStremio",
+      "description": "Persian Stremio plugin for movies, series,and Persian media content in Iranian & English.",
+      "version": "1.4.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/persianstremio.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/qq6V2fTL/persian.png",
+      "contentLanguage": [
+        "en",
+        "pe"
+      ]
+    },
+    {
+      "id": "peachify",
+      "name": "\ud83c\udf51 Peachify",
+      "description": "Streams from peachify.top \u2014 3 server sources (MovieBox/Holly/Air) via Cloudflare Workers with AES-256-GCM decryption",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/peachify.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://i.postimg.cc/tCz8CDH3/peachify.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "te",
+        "ta",
+        "pt"
+      ]
+    },
+    {
+      "id": "playimdb",
+      "name": "PlayIMDb",
+      "description": "High-Speed Direct Streaming for Movies (IMDb ID Extract)",
+      "version": "2.0.0",
+      "author": "PirateZoro9",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/playimdb.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/KzjPtYWY/imdb.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "purstream",
+      "name": "Purstream",
+      "description": "Films and series in French (VF) / subtitled French (VOSTFR) / multi-language (MULTI) from purstream.art.",
+      "version": "3.0.0",
+      "author": "wooodyhood",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/purstream.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/7L5shxmC/purstream.png",
+      "contentLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "showbox",
+      "name": "ShowBox",
+      "description": "ShowBox streaming with multiple quality options and versions",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/showbox.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/8c5XGzsx/showbox.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "topcartoons",
+      "name": "TopCartoons",
+      "description": "Popular cartoons streaming",
+      "version": "1.0.0",
+      "author": "Phisher",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/topcartoons.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/3xVsbwp8/topcartoons.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "torrentio",
+      "name": "\ud83e\uddf2 Torrentio",
+      "description": "Torrentio \u2013 Torrent streaming. Supports optional debrid services.",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/torrentio.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/ZRYTCy0T/torrentio.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "vidrock",
+      "name": "\ud83e\udea8 VidRock",
+      "description": "VidRock - 1080p 480p and 360p",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vidrock.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/brxL7qg3/multivid.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "uhdmovies",
+      "name": "UHDMovies",
+      "description": "UHD Movies streaming with multiple resolution",
+      "version": "1.2.1",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/uhdmovies.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=uhdmovies.pink&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "description": "VegaMovies streaming with high-quality direct links",
+      "version": "2.0",
+      "author": "piratezoro9",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vegamovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://i.postimg.cc/TwYK26jn/vegamovies.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "description": "Vidlink streaming with encrypted TMDB ID support for movies and TV shows",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vidlink.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/RZRHQd75/vidlink.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "videasy",
+      "name": "VidEasy",
+      "description": "Videasy streaming with encrypted TMDB ID support for movies and TV shows",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/videasy.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/7LHYMtVV/videasy.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidsrc",
+      "name": "VidSrc",
+      "description": "Vidsrc - The best place to watch movies and TV shows online for free. Stream in 1080p HD",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vidsrc.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/ncMLBsLJ/vidsrc.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "description": "VixSrc - The best place to watch movies and TV shows online for free. Stream in 1080p HD",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vixsrc.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/1tHrBvzs/vixsrc.png",
+      "contentLanguage": [
+        "en",
+        "Ita"
+      ]
+    },
+    {
+      "id": "vidfast",
+      "name": "VidFast",
+      "description": "Stream movies and TV shows from vidfast.pro.",
+      "version": "1.0.0",
+      "author": "Dustincos",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vidfast.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/0Qp8PSx5/vidfast.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidlove",
+      "name": "\u2764\ufe0f VidLove",
+      "description": "Movie and TV show streams from MovieBox, LookMovie, VidnNest etc",
+      "version": "1.0.0",
+      "author": "Jeff",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/vidlove.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "https://i.postimg.cc/ZRjQytBY/vidlove.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "xpass",
+      "name": "XPass",
+      "description": "Play Movie/TV by TMDB ID or IMDb ID",
+      "version": "1.0.0",
+      "author": "Dustincos",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/xpass.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/tgqNQxdy/xpass.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "zinkmovies",
+      "name": "ZinkMovies",
+      "description": "Bollywood Movies, Hollywood Movies, South Indian Movies, Hindi Dubbed Movies, Web Series, OTT Releases, & Trending Cinema",
+      "version": "1.0.0",
+      "author": "Kabir",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/zinkmovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/XqCZyCgp/zinkmovies.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "reanime",
+      "name": "Reanime",
+      "description": "Reanime anime streaming with automated AniList mapping and subtitle support",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/reanime.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=reanime.to&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "mapple",
+      "name": "Mapple",
+      "description": "Mapple multi-hoster movies and TV streaming with PoW session verification and direct HLS streams",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/providers/mapple.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=mapple.fun&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "streamflix",
+      "name": "StreamFlix",
+      "description": "Direct links via StreamFlix API",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/providers/streamflix.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://streamflix.app/assets/images/logo-text-148x72.png",
+      "contentLanguage": [
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "yflix",
+      "name": "YFlix",
+      "description": "YFlix streaming",
+      "version": "1.1.2",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/providers/yflix.js",
+      "enabled": true,
+      "limited": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://yflix.to/assets/uploads/2f505f3de3c99889c1a72557f3e3714fc0c457b0.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidnest",
+      "name": "Vidnest",
+      "description": "Vidnest streaming with encrypted AES-GCM sources",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/providers/vidnest.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidnest-anime",
+      "name": "VidnestAnime",
+      "description": "Vidnest anime streaming with TMDB\u2192AniList mapping and 5 servers (hindi, satoru, miko, pahe, anya)",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/providers/vidnest-anime.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "limited": true,
+      "notes": "Automatically maps TMDB IDs to AniList. Supports sub/dub."
+    },
+    {
+      "id": "cinevibe",
+      "name": "Cinevibe",
+      "description": "Cinevibe (Movies)",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/providers/cinevibe.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinevibe.online&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "kisskh",
+      "name": "Kisskh",
+      "description": "Asian Drama & Anime streaming",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/kisskh.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://kisskh.ovh/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "id"
+      ]
+    },
+    {
+      "id": "dvdplay",
+      "name": "Dvdplay",
+      "description": "Auto-generated description for Dvdplay",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/dvdplay.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "hdrezka",
+      "name": "Hdrezka",
+      "description": "Auto-generated description for Hdrezka",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/hdrezka.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "idlix",
+      "name": "Idlix",
+      "description": "Auto-generated description for Idlix",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/idlix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "mallumv",
+      "name": "Mallumv",
+      "description": "Auto-generated description for Mallumv",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/mallumv.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "myflixer-extractor",
+      "name": "Myflixer-extractor",
+      "description": "Auto-generated description for Myflixer-extractor",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/myflixer-extractor.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "watch32",
+      "name": "Watch32",
+      "description": "Auto-generated description for Watch32",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/watch32.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "xprime",
+      "name": "Xprime",
+      "description": "Auto-generated description for Xprime",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/xprime.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "adimoviebox",
+      "name": "Adimoviebox",
+      "description": "Auto-generated description for Adimoviebox",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/adimoviebox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://via.placeholder.com/150",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "moonvidmodyfilmdizi",
+      "name": "MoonVidmodyFilmDizi",
+      "description": "En yeni filmlleri g\u00fcvenli ve h\u0131zl\u0131 \u015fekilde sunar.",
+      "version": "1.0.0",
+      "author": "MoOnCrOwN",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/moonvidmodyfilmdizi.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "tamilmv",
+      "name": "TamilMV",
+      "description": "TamilMV provider for Nuvio.",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/tamilmv.js",
+      "enabled": true,
+      "logo": "https://www.1tamilmv.band/uploads/monthly_2025_02/logo.png.bcc33561bc1d7345f7c6237a80238992.png",
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tamilblasters",
+      "name": "Tamilblasters",
+      "description": "Tamilblasters provider for Nuvio.",
+      "version": "1.0.1",
+      "author": "User",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/tamilblasters.js",
+      "enabled": true,
+      "logo": "https://1tamilblasters.bz/uploads/monthly_2025_10/169356039_TBLwhitelogo.png.50e3c98229dab88b167074a68df15caf.png",
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tamilian",
+      "name": "Tamilian",
+      "description": "Tamilian provider for Nuvio.",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/tamilian.js",
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "moviesda",
+      "name": "Moviesda",
+      "description": "Moviesda provider for Nuvio.",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/moviesda.js",
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "isaidub",
+      "name": "Isaidub",
+      "description": "Isaidub provider for Nuvio",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/isaidub.js",
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "toonhub",
+      "name": "ToonHub",
+      "description": "ToonHub provider for Nuvio (Animes & Cartoons)",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/toonhub.js",
+      "enabled": true,
+      "logo": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animelok",
+      "name": "Animelok",
+      "description": "Animelok provider for Nuvio (Anime in multiple languages)",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/animelok.js",
+      "enabled": true,
+      "logo": "https://animelok.to/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo.5c53cc50.png&w=384&q=75",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "en",
+        "ja"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "xdmovies",
+      "name": "XDmovies",
+      "description": "XDmovies provider for Nuvio (Movies and TV Shows)",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/xdmovies.js",
+      "enabled": true,
+      "logo": "https://xdmovies.site/assets/logo1.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dramafull",
+      "name": "DramaFull",
+      "description": "DramaFull provider for Nuvio. Specializes in Asian dramas.",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/src/providers/dramafull.js",
+      "enabled": true,
+      "logo": "https://dramafull.cc/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "ko",
+        "zh",
+        "ja"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "redflix",
+      "name": "RedFlix",
+      "description": "RedFlix stream provider",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/redflix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "anizen",
+      "name": "AniZen",
+      "description": "AniZen stream provider",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/anizen.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "ja",
+        "en"
+      ]
+    },
+    {
+      "id": "anikage",
+      "name": "AniKage",
+      "description": "AniKage anime streaming with multi-subtitles and multi-servers",
+      "version": "2.4.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/anikage.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=anikage.cc&sz=128",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "multimovies",
+      "name": "MultiMovies",
+      "description": "MultiMovies fast streaming servers with direct embeds and dual audio support",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/multimovies.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=multimovies.garden&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "toonstream",
+      "name": "ToonStream",
+      "description": "ToonStream direct anime and cartoon streaming with Hindi and English dubs",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/toonstream.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=toonstream.us&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
+      ]
+    },
+    {
+      "id": "puretoons",
+      "name": "PureToons",
+      "description": "PureToons Indian cartoon & anime collection in Hindi dubs",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/puretoons.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=puretoons.in&sz=128",
+      "contentLanguage": [
+        "hi",
+        "en"
+      ]
+    },
+    {
+      "id": "ls2allanimes",
+      "name": "LS2AllAnimes",
+      "description": "Multi-language Anime & Animated Movies in Hindi, Tamil, Telugu, Malayalam, English & Japanese",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/ls2allanimes.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=ls2allanimes.fun&sz=128",
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "hdplay4u",
+      "name": "HDPlay4u",
+      "description": "Direct HLS streams for Movies & TV Series from HDPlay4u",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/hdplay4u.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hdplay4u.tv&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "category": "general",
+      "maxResolution": "4K",
+      "tags": [
+        "Nuvio",
+        "4K",
+        "Hindi",
+        "English",
+        "M3U8"
+      ]
+    },
+    {
+      "id": "anikoto",
+      "name": "Anikoto",
+      "description": "Anime streaming in Sub & Dub HD from Anikoto",
+      "version": "1.0.0",
+      "author": "Chole Bhature",
+      "supportedTypes": [
+        "anime",
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/anikoto.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=anikoto.net&sz=128",
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "Nuvio",
+        "Anime",
+        "Sub",
+        "Dub",
+        "M3U8"
+      ]
+    },
+    {
+      "id": "vidsrcto",
+      "name": "VidSrc.to",
+      "description": "VidSrc",
+      "version": "1.0.0",
+      "author": "swapvar16-coder",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/swapvar16-coder/Nuvio-providers/main/providers/vidsrcto.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "hdepic",
+      "name": "HDEpic",
+      "description": "HDEpic",
+      "version": "1.0.0",
+      "author": "swapvar16-coder",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/swapvar16-coder/Nuvio-providers/main/providers/hdepic.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "superstream",
+      "name": "SuperStream",
+      "description": "SuperStream",
+      "version": "1.0.0",
+      "author": "swapvar16-coder",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/swapvar16-coder/Nuvio-providers/main/providers/superstream.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "cinehd",
+      "name": "CineHD",
+      "description": "CineHD",
+      "version": "1.0.0",
+      "author": "swapvar16-coder",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/swapvar16-coder/Nuvio-providers/main/providers/cinehd.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "streamex",
+      "name": "StreameX",
+      "description": "StreameX",
+      "version": "1.0.0",
+      "author": "swapvar16-coder",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/swapvar16-coder/Nuvio-providers/main/providers/streamex.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "flemmix",
+      "name": "\ud83d\udd25 Flemmix",
+      "description": "Films et s\u00e9ries en streaming VF/VOSTFR sur Flemmix.",
+      "version": "1.0.130",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/flemmix--nuvio--f566b8ccafacb3aa.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/flemmix.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained"
+    },
+    {
+      "id": "kehflix",
+      "name": "\ud83c\udfac Kehflix",
+      "description": "Kehflix provider g\u00e9r\u00e9 par NiakVIO via son hub officiel et son domaine terminal.",
+      "version": "1.0.99",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/kehflix.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/kehflix--nuvio--88901229b69124f4.js",
+      "enabled": false,
+      "disabledPlatforms": [],
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained"
+    },
+    {
+      "id": "animesama-co",
+      "name": "\ud83d\udc0d AnimeSama.co (DLE Mirror)",
+      "description": "Animes VF et VOSTFR en streaming sur AnimeSama.co (miroir DLE).",
+      "version": "1.0.122",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/animesama-co--nuvio--5539a8514eec84ed.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/animesama-co.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "animesultra",
+      "name": "\ud83d\ude80 AnimesUltra",
+      "description": "Animes en streaming VOSTFR et VF.",
+      "version": "1.0.123",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/animesultra--nuvio--7fab3872ae437175.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/animesultra.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "animevostfr",
+      "name": "\ud83c\uddeb\ud83c\uddf7 AnimeVOSTFR",
+      "description": "Animes VF et VOSTFR en streaming gratuit sur AnimeVOSTFR.",
+      "version": "1.1.153",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/animevostfr--nuvio--16f430998bd11e96.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/animevostfr.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "coflix",
+      "name": "\ud83c\udfa5 Coflix",
+      "description": "Films et s\u00e9ries en streaming VF/VOSTFR sur Coflix.wiki.",
+      "version": "1.0.129",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/coflix--nuvio--b91ea1216034d130.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/coflix.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained"
+    },
+    {
+      "id": "FRENCH-MANGA",
+      "name": "\ud83c\uddeb\ud83c\uddf7 French-Manga",
+      "description": "Animes VF et VOSTFR en streaming sur French-Manga.net",
+      "version": "1.0.194",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/french-manga--nuvio--4228503a1d17d91c.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/french-manga.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "mugiwarastream",
+      "name": "\ud83d\udc52 Mugiwara-no-Streaming",
+      "description": "Streaming gratuit d'animes et scans en bonne qualite via API Next.js.",
+      "version": "1.0.187",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/mugiwarastream--nuvio--5e3158a02e903c69.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/mugiwarastream.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "neko-sama",
+      "name": "\ud83d\udc31 Neko-Sama",
+      "description": "Anime VF et VOSTFR en streaming sur animes-sama.su (via neko-sama.lol).",
+      "version": "0.0.124",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/neko-sama--nuvio--c99e7aeb8076290f.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/neko-sama.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "papadustream",
+      "name": "\ud83c\udf7f Papadustream",
+      "description": "Films et s\u00e9ries TV en streaming HLS via Papadustream.",
+      "version": "1.0.150",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/papadustream--nuvio--19fe48eba72c07e8.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/papadustream.webp",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "voiranime",
+      "name": "\ud83d\udc41\ufe0f VoirAnime",
+      "description": "Un des plus gros catalogues fran\u00e7ais d'animes.",
+      "version": "1.2.133",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/voiranime--nuvio--3a975c32e8632841.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/voiranime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_regression",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "voiranime-homes",
+      "name": "\ud83c\udfe0 VoirAnime.homes",
+      "description": "Animes VF et VOSTFR en streaming sur voiranime.homes (moteur DLE, miroir French-Manga).",
+      "version": "0.0.118",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/voiranime-homes--nuvio--3121af19024f1f37.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/voiranime-homes.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "voiranime-rip",
+      "name": "\ud83d\udc41\ufe0f VoirAnime.rip",
+      "description": "Animes VF et VOSTFR en streaming sur VoirAnime.rip (site DLE).",
+      "version": "1.0.125",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/voiranime-rip--nuvio--3053949c679b347d.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/voiranime-rip.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "vostfree",
+      "name": "\ud83c\udd93 Vostfree",
+      "description": "Animes VF et VOSTFR en streaming et t\u00e9l\u00e9chargement.",
+      "version": "1.1.137",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/vostfree--nuvio--0db9a4fe4e45088c.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/vostfree.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "wookafr",
+      "name": "\ud83c\uddeb\ud83c\uddf7 Wookafr",
+      "description": "Films et s\u00e9ries en streaming VF sur Wookafr.",
+      "version": "1.0.153",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/wookafr--nuvio--c9d61c4e59fd5794.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/wookafr.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained"
+    },
+    {
+      "id": "ANIME-ULTIME",
+      "name": "\ud83d\udd25 Anime-Ultime",
+      "description": "Animes VOSTFR et VF en streaming sur v5.anime-ultime.net (s\u00e9ries licenci\u00e9es exclues par le site).",
+      "version": "0.0.114",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/anime-ultime--nuvio--a4c9aed162c187c4.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/anime-ultime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "disabledReason": "auto_off_current_architecture_regression",
+      "disabledAt": "2026-11-14",
+      "purgeAfter": "2026-11-21",
+      "lifecycleState": "disabled-retained",
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "sflix",
+      "name": "\ud83c\udfac SFlix",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 90, priority A.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/sflix--nuvio--d52e0d1ac3e00bea.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/sflix.webp"
+    },
+    {
+      "id": "rivestream",
+      "name": "\ud83d\udd17 Rive",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 93, priority A.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/rivestream--nuvio--9e9a9a7868a593f1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/rivestream.webp"
+    },
+    {
+      "id": "vidsrc2",
+      "name": "\ud83d\udd17 VidSrcProvider",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 90, priority A.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/vidsrc2--nuvio--cd0631f6bcb6e8f2.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/vidsrc2.webp"
+    },
+    {
+      "id": "asiaflix",
+      "name": "\ud83c\udfac AsiaFlixProvider",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 87, priority A-.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/asiaflix--nuvio--20710bcb86621f65.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/asiaflix.webp"
+    },
+    {
+      "id": "CORSFLIX",
+      "name": "\ud83c\udfac CorsFlix",
+      "description": "CorsFlix provider managed by NiakVIO.",
+      "version": "1.0.48",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/corsflix--nuvio--77c7dcfd039c1340.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/corsflix.webp"
+    },
+    {
+      "id": "EMNEXMOVIES",
+      "name": "\ud83c\udfac EmnexMovies",
+      "description": "EmnexMovies provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/emnexmovies--nuvio--a9c8c79bc0f01fc3.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/emnexmovies.webp"
+    },
+    {
+      "id": "LATESTMOVIES",
+      "name": "\ud83c\udfac LatestMovies",
+      "description": "LatestMovies provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/latestmovies--nuvio--be98a9a58c71c875.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/latestmovies.webp"
+    },
+    {
+      "id": "ARROWTV",
+      "name": "\ud83d\udcfa ArrowTV",
+      "description": "ArrowTV provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/arrowtv--nuvio--38ea5f594b4eff81.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/arrowtv.webp"
+    },
+    {
+      "id": "chillflix",
+      "name": "\ud83c\udfac Chillflix",
+      "description": "Chillflix provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/chillflix-32ceb4b6c511b1cb.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/chillflix.webp",
+      "disabledReason": "auto_off_current_architecture_nonfunctional",
+      "disabledAt": "2026-11-16",
+      "purgeAfter": "2026-11-23",
+      "lifecycleState": "disabled-retained"
+    },
+    {
+      "id": "NEONFLIX",
+      "name": "\ud83c\udfac Neonflix",
+      "description": "Neonflix provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/neonflix--nuvio--35b8cfd207be193c.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/neonflix.webp"
+    },
+    {
+      "id": "BOREDFLIX",
+      "name": "\ud83c\udfac BoredFlix",
+      "description": "BoredFlix provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/boredflix--nuvio--f83af5d326776b7c.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/boredflix.webp"
+    },
+    {
+      "id": "SHUTTLETV",
+      "name": "\ud83d\udcfa ShuttleTV",
+      "description": "ShuttleTV provider managed by NiakVIO.",
+      "version": "1.0.49",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/shuttletv--nuvio--5c64b14001acd553.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/shuttletv.webp"
+    },
+    {
+      "id": "PRIMEWIRE",
+      "name": "\ud83d\udd17 PrimeWire",
+      "description": "PrimeWire provider managed by NiakVIO.",
+      "version": "1.0.48",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/primewire--nuvio--d7b51a82ac08ee41.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/primewire.webp"
+    },
+    {
+      "id": "67MOVIES",
+      "name": "\ud83c\udfac 67Movies",
+      "description": "67Movies provider managed by NiakVIO.",
+      "version": "1.0.48",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/67movies--nuvio--60d23ee73213d6dd.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/67movies.webp"
+    },
+    {
+      "id": "WATCH-CARTOON-ONLINE",
+      "name": "\ud83d\udd17 Watch Cartoon Online",
+      "description": "Watch Cartoon Online provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/watch-cartoon-online--nuvio--d14dd15ad824d3f7.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/watch-cartoon-online.webp"
+    },
+    {
+      "id": "CINEMABZ",
+      "name": "\ud83c\udfac Cinema BZ",
+      "description": "Cinema BZ provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/cinemabz--nuvio--a0d128e02000af9f.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinemabz.webp"
+    },
+    {
+      "id": "FLIXER",
+      "name": "\ud83c\udfac Flixer",
+      "description": "Flixer provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/flixer--nuvio--a5b1d73300774178.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/flixer.webp"
+    },
+    {
+      "id": "CINEGRAM",
+      "name": "\ud83c\udfac Cinegram",
+      "description": "Cinegram provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/cinegram--nuvio--b87b8a4a700e2e75.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinegram.webp"
+    },
+    {
+      "id": "MOVISH",
+      "name": "\ud83d\udd17 Movish",
+      "description": "Movish provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/movish--nuvio--51c1897685f491cd.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/movish.webp"
+    },
+    {
+      "id": "VUFLIX",
+      "name": "\ud83c\udfac Vuflix",
+      "description": "Vuflix provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/vuflix--nuvio--284e4787aca5e728.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/vuflix.webp"
+    },
+    {
+      "id": "OVERLOOK",
+      "name": "\ud83d\udd17 Overlook",
+      "description": "Overlook provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/overlook--nuvio--eb8a1455cdc16d79.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/overlook.webp"
+    },
+    {
+      "id": "HEXA",
+      "name": "\ud83d\udd17 Hexa",
+      "description": "Hexa provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/hexa--nuvio--8135b1c7f57d76c9.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/hexa.webp"
+    },
+    {
+      "id": "MOVIEBITE",
+      "name": "\ud83c\udfac MovieBite",
+      "description": "MovieBite provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/moviebite--nuvio--f5b0fb285e9a95ef.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/moviebite.webp"
+    },
+    {
+      "id": "PSTREAM",
+      "name": "\u25b6\ufe0f PStream",
+      "description": "PStream provider managed by NiakVIO.",
+      "version": "1.0.47",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/pstream--nuvio--d47f6502172b597a.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/pstream.webp"
+    },
+    {
+      "id": "flickystream",
+      "name": "\u25b6\ufe0f FlickyStream",
+      "description": "FlickyStream provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/flickystream--nuvio--f28eae3a3924e7fd.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/flickystream.webp"
+    },
+    {
+      "id": "flikhub",
+      "name": "\ud83d\udd17 FlikHub",
+      "description": "FlikHub provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/flikhub--nuvio--5d929df0daf11858.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/flikhub.webp"
+    },
+    {
+      "id": "diostream",
+      "name": "\u25b6\ufe0f DioStream",
+      "description": "DioStream provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/diostream--nuvio--fa27bdcae92258a1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/diostream.webp"
+    },
+    {
+      "id": "nomorflix",
+      "name": "\ud83c\udfac Nomorflix",
+      "description": "Nomorflix provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/nomorflix--nuvio--b3c20bbf4f91b2b0.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/nomorflix.webp"
+    },
+    {
+      "id": "svstream",
+      "name": "\u25b6\ufe0f SvStream",
+      "description": "SvStream provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/svstream--nuvio--999c4d63bb54b17b.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/svstream.webp"
+    },
+    {
+      "id": "cinejoy",
+      "name": "\ud83c\udfac Cinejoy",
+      "description": "Cinejoy provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/cinejoy--nuvio--f7d127a537713b8d.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinejoy.webp"
+    },
+    {
+      "id": "MEOWTV",
+      "name": "\ud83d\udcfa MeowTV",
+      "description": "MeowTV provider managed by NiakVIO.",
+      "version": "1.0.42",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/meowtv--nuvio--0db840e2102b93d3.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/meowtv.webp"
+    },
+    {
+      "id": "willow",
+      "name": "\ud83d\udd17 Willow",
+      "description": "Willow provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/willow--nuvio--75040f38d5a519d5.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/willow.webp"
+    },
+    {
+      "id": "7movies",
+      "name": "\ud83c\udfac 7Movies",
+      "description": "7Movies provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/7movies--nuvio--091b1bea5b39e579.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/7movies.webp"
+    },
+    {
+      "id": "all-you-can-watch",
+      "name": "\ud83d\udd17 All You Can Watch",
+      "description": "All You Can Watch provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/all-you-can-watch--nuvio--0bf00884fa7723e0.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/all-you-can-watch.webp"
+    },
+    {
+      "id": "bcine",
+      "name": "\ud83c\udfac bCine",
+      "description": "bCine provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/bcine--nuvio--601aac600d644a2e.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/bcine.webp"
+    },
+    {
+      "id": "cinestream",
+      "name": "\ud83c\udfac Cinestream",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 99, priority A.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinestream.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/cinestream--nuvio--2e7ed6b61ce3ee24.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "MOVIX-FR",
+      "name": "\ud83d\udd17 Movix",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 97, priority A.",
+      "version": "1.0.2",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/movix-fr.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/movix-fr--nuvio--42e4da93050c0452.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "yablom",
+      "name": "\ud83d\udd17 yablom",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 97, priority A.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/yablom.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/yablom--nuvio--1c18dbc85a8d0c9c.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "myfluneo",
+      "name": "\ud83d\udd17 myfluneo",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 93, priority A.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/myfluneo.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/myfluneo--nuvio--e797896f73a6295f.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "cpasmal",
+      "name": "\ud83d\udd17 CpasMal",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 88, priority A-.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cpasmal.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/cpasmal--nuvio--12e43325b2ec4db6.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "FREMBED",
+      "name": "\ud83d\udd17 Frembed",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 86, priority A-.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/frembed.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/frembed--nuvio--7b7915fb56670142.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "nakastream",
+      "name": "\u25b6\ufe0f NakaStream",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 86, priority A-.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/nakastream.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/nakastream--nuvio--249d51a0d538dff0.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "1JOUR1FILM0626",
+      "name": "\ud83c\udfac 1jour1film0626",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 83, priority A-.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/1jour1film0626.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/1jour1film0626--nuvio--b6adb1bd66684547.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "dotriv",
+      "name": "\ud83d\udd17 Dotriv",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 83, priority A-.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/dotriv.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/dotriv--nuvio--6b29ee86a380adf4.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "ilmiv",
+      "name": "\ud83d\udd17 ILMIV",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 83, priority A-.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/ilmiv.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/ilmiv--nuvio--63eaceb3f0d68de5.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "KIDRAZ",
+      "name": "\ud83d\udd17 Kidraz",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 83, priority A-.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/kidraz.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/kidraz--nuvio--4456bf5ce15a7ecf.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "kordoz",
+      "name": "\ud83d\udd17 Kordoz",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 83, priority A-.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/kordoz.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/kordoz--nuvio--9660f32ce29b0a5b.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "NEOBAM",
+      "name": "\ud83d\udd17 Neobam",
+      "description": "Candidate from user-supplied NiakVIO inventory; score 83, priority A-.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/neobam.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/neobam--nuvio--cbaef3aae5c62933.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "FEXINI",
+      "name": "\ud83d\udd17 Fexini",
+      "description": "Fexini provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/fexini.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/fexini--nuvio--3fb5e8c4e3d589e9.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "FULLANIME",
+      "name": "\ud83c\udf65 FullAnime",
+      "description": "FullAnime provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/fullanime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/fullanime--nuvio--72c7fa159794e7d4.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "ANIMEONSEN",
+      "name": "\ud83c\udf38 AnimeOnsen",
+      "description": "AnimeOnsen provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/animeonsen.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/animeonsen--nuvio--ce8c2cde216586d5.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "ANISAMA",
+      "name": "\ud83d\udd17 Anisama",
+      "description": "Anisama provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/anisama.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/anisama--nuvio--e9022de83461c34c.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "ZONE-STREAMING",
+      "name": "\u25b6\ufe0f Zone-Streaming",
+      "description": "Zone-Streaming provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/zone-streaming.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/zone-streaming--nuvio--61fa02d8138ad374.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "DULOURD",
+      "name": "\ud83c\udfcb\ufe0f DuLourd",
+      "description": "DuLourd provider managed by NiakVIO.",
+      "version": "1.0.45",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/dulourd.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/dulourd--nuvio--44644b88e1ace108.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "FRANIME",
+      "name": "\ud83c\udf38 FrAnime",
+      "description": "FrAnime provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/franime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/franime--nuvio--ad4ab08fc2b89876.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "FAWESOME",
+      "name": "\ud83d\udd17 Fawesome",
+      "description": "Fawesome provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/fawesome.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/fawesome--nuvio--ce5ba2b691cba7d0.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "CINETIMES",
+      "name": "\ud83c\udfac CineTimes",
+      "description": "CineTimes provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinetimes.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/cinetimes--nuvio--7efdbdf0e48c4d04.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "SKSTREAM",
+      "name": "\u25b6\ufe0f SKStream",
+      "description": "SKStream provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/skstream.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/skstream--nuvio--8a107e97c36979f9.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "YOUTITOU",
+      "name": "\ud83d\udd17 YouTitou",
+      "description": "YouTitou provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/youtitou.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/youtitou--nuvio--62bbf9ff160d3ebb.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "WAVEANIME",
+      "name": "\ud83c\udf0a WaveAnime",
+      "description": "WaveAnime provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/waveanime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/waveanime--nuvio--a8a8b95c777bae20.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "FILM-A-REVOIR",
+      "name": "\ud83c\udfac Film \u00e0 Revoir",
+      "description": "Film \u00e0 Revoir provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/film-a-revoir.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/film-a-revoir--nuvio--9cac592017069230.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "FRENCHSTREAM",
+      "name": "\ud83c\uddeb\ud83c\uddf7 French-stream",
+      "description": "French-stream provider managed by NiakVIO.",
+      "version": "2.0.58",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/frenchstream.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/frenchstream--nuvio--8d00e2d98d3a1c4a.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "STIGSTREAM",
+      "name": "\u25b6\ufe0f Stigstream",
+      "description": "Stigstream provider managed by NiakVIO.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/stigstream.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/stigstream--nuvio--01e03c7f30d3681b.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "FRENCH-ANIME",
+      "name": "\ud83c\udf38 French Anime",
+      "description": "French Anime provider managed by NiakVIO.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/french-anime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/french-anime--nuvio--0239797461a02ac5.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "MOIFLIX",
+      "name": "\ud83c\udfac Moiflix",
+      "description": "Moiflix provider managed by NiakVIO.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/moiflix.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/moiflix--nuvio--0381a1fb4d683e90.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "VOIRSERIE",
+      "name": "\ud83d\udd17 VoirSerie",
+      "description": "VoirSerie provider managed by NiakVIO.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/voirserie.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/voirserie--nuvio--3424842ee835c32e.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "WEBFLIX",
+      "name": "\ud83c\udfac Webflix",
+      "description": "Webflix provider managed by NiakVIO.",
+      "version": "1.0.2",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/webflix.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/webflix--nuvio--e2358ab1db0255e0.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "ZONE-TELECHARGEMENT",
+      "name": "\ud83d\udd17 Zone-T\u00e9l\u00e9chargement",
+      "description": "Zone-T\u00e9l\u00e9chargement provider managed by NiakVIO.",
+      "version": "1.0.1",
+      "author": "NiakVIO",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/zone-telechargement.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/providers/zone-telechargement--nuvio--a913c37fe003a139.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "dpstream",
+      "name": "\u25b6\ufe0f DPStream",
+      "description": "DPStream provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/dpstream--nuvio--e5e1c3b834afd449.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/dpstream.webp"
+    },
+    {
+      "id": "openflix",
+      "name": "\ud83c\udfac OpenFlix",
+      "description": "OpenFlix provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/openflix.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/openflix--nuvio--168a72db00c9a6a4.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "dessinanime",
+      "name": "\ud83c\udf38 Dessinanime",
+      "description": "Dessinanime provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/dessinanime.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/dessinanime--nuvio--562d8165346ccbb6.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "aether",
+      "name": "\ud83d\udd17 Aether",
+      "description": "Aether provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/aether.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/aether--nuvio--abad67fe8ba729c6.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "cineflux",
+      "name": "\ud83c\udfac CineFlux",
+      "description": "CineFlux provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cineflux.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/cineflux--nuvio--2b9f299edc775700.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "animeko",
+      "name": "\ud83c\udf38 Animeko",
+      "description": "Animeko provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/animeko.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "hasSettings": false,
+      "supportedTypes": [
+        "anime",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/animeko--nuvio--e4db011b1b7086e7.js",
+      "disabledPlatforms": [],
+      "canonicalSupportedTypes": [
+        "anime"
+      ]
+    },
+    {
+      "id": "wowfilms0626",
+      "name": "\ud83c\udfac wowfilms0626",
+      "description": "wowfilms0626 provider managed by NiakVIO.",
+      "version": "1.0.0",
+      "author": "NiakVIO",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/wowfilms0626.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [],
+      "hasSettings": false,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/provider-disabled/wowfilms0626--nuvio--ddbf05544a78c615.js",
+      "disabledPlatforms": []
+    },
+    {
+      "id": "vidzee",
+      "name": "Vidzee",
+      "description": "Vidzee multi-server streaming with subtitles (Streamline port of CineStream).",
+      "version": "1.3.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/vidzee.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=player.vidzee.wtf&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidcore",
+      "name": "Vidcore",
+      "description": "Vidcore multi-server streaming with subtitles (Streamline port of CineStream).",
+      "version": "1.3.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/vidcore.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidcore.io&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vaplayer",
+      "name": "VaPlayer",
+      "description": "VaPlayer HLS streams with subtitles (Streamline port of CineStream).",
+      "version": "1.3.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/vaplayer.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vaplayer.ru&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "primesrc",
+      "name": "PrimeSrc",
+      "description": "PrimeSrc multi-server direct links (Streamline port of CineStream).",
+      "version": "1.3.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/primesrc.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=primesrc.me&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "rogmovies",
+      "name": "RogMovies",
+      "description": "RogMovies for Indian titles, full quality kept (Streamline port of CineStream).",
+      "version": "1.5.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/rogmovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=rogmovies.top&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "bollyflix",
+      "name": "Bollyflix",
+      "description": "Bollyflix multi-quality direct links (Streamline port of CineStream).",
+      "version": "1.5.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/bollyflix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=bollyflix.in&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "just4anime",
+      "name": "Just4Anime",
+      "description": "Just4Anime multi-server anime sub/dub with multi-audio HLS and VTT subtitles (Streamline port of CineStream).",
+      "version": "1.0.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/just4anime.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=just4anime.online&sz=128",
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "torrents",
+      "name": "Torrents",
+      "description": "Torrentio + TorrentsDB magnets for Nuvio native debrid. All swarms kept, incl. giant REMUX (Streamline port of CineStream).",
+      "version": "1.3.0",
+      "author": "Streamline",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/providers/torrents.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=torrentio.strem.fun&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "autoembed",
+      "name": "AutoEmbed",
+      "description": "Multi-source auto-embed streaming",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/refs/heads/source/providers/autoembed.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=autoembed.app&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "notorrent",
+      "name": "NoTorrent",
+      "description": "Free streaming for movies and TV episodes",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/refs/heads/source/providers/notorrent.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://notorrent.nl/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidfast-203",
+      "name": "VidFastPro",
+      "description": "Multi-server streaming via VidFast Pro",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/refs/heads/source/providers/vidfast.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidfast.pro&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    }
+  ]
+}

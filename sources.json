@@ -1,0 +1,145 @@
+{
+  "notes": "Seed sources. Add any addon manifest URL here, or replace a manifestUrl with your configured manifest URL (for example your own AIOStreams/Comet/MediaFusion configuration). The checker keeps only sources that pass.",
+  "pluginRepositories": [
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/NuvioPlugin/All-in-One-Nuvio/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/yoruix/nuvio-providers/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/phisher98/phisher-nuvio-providers/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/refs/heads/master/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/onrcvndev/nuvio-providers/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/ArabibZ/nuvio-providers/master/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/swapvar16-coder/Nuvio-providers/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/no-anime/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/vf/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/niakw/NiakVIO/refs/heads/main/vf-no-anime/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/itsmeadarsh2008/Streamline/main/manifest.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/refs/heads/source/manifest.json"
+    }
+  ],
+  "sources": [
+    {
+      "category": "streams-aggregator",
+      "configureUrl": "https://aiostreams.elfhosted.com/stremio/configure",
+      "manifestUrl": "https://aiostreams.elfhosted.com/manifest.json",
+      "name": "AIOStreams (ElfHosted)"
+    },
+    {
+      "category": "streams",
+      "configureUrl": "https://comet.elfhosted.com/configure",
+      "manifestUrl": "https://comet.elfhosted.com/manifest.json",
+      "name": "Comet (ElfHosted)"
+    },
+    {
+      "category": "streams",
+      "configureUrl": "https://comet.feels.legal/configure",
+      "manifestUrl": "https://comet.feels.legal/manifest.json",
+      "name": "Comet (feels.legal)"
+    },
+    {
+      "category": "streams",
+      "configureUrl": "https://mediafusion.elfhosted.com/configure",
+      "manifestUrl": "https://mediafusion.elfhosted.com/manifest.json",
+      "name": "MediaFusion (ElfHosted)"
+    },
+    {
+      "category": "streams",
+      "configureUrl": "https://torrentio.strem.fun/configure",
+      "manifestUrl": "https://torrentio.strem.fun/manifest.json",
+      "name": "Torrentio"
+    },
+    {
+      "category": "metadata",
+      "configureUrl": "https://aiometadata.elfhosted.com/configure",
+      "manifestUrl": "https://aiometadata.elfhosted.com/manifest.json",
+      "name": "AIOMetadata (ElfHosted)"
+    },
+    {
+      "category": "metadata",
+      "manifestUrl": "https://v3-cinemeta.strem.io/manifest.json",
+      "name": "Cinemeta"
+    },
+    {
+      "category": "metadata",
+      "configureUrl": "https://tmdb.elfhosted.com/configure",
+      "manifestUrl": "https://tmdb.elfhosted.com/manifest.json",
+      "name": "TMDB Addon (ElfHosted)"
+    },
+    {
+      "category": "anime-metadata",
+      "manifestUrl": "https://anime-kitsu.strem.fun/manifest.json",
+      "name": "Anime Kitsu"
+    },
+    {
+      "category": "recommendations",
+      "configureUrl": "https://watchly.elfhosted.com/configure",
+      "manifestUrl": "https://watchly.elfhosted.com/manifest.json",
+      "name": "Watchly (ElfHosted)"
+    },
+    {
+      "category": "subtitles",
+      "manifestUrl": "https://opensubtitles-v3.strem.io/manifest.json",
+      "name": "OpenSubtitles v3"
+    },
+    {
+      "category": "subtitles",
+      "configureUrl": "https://subsource.strem.top/configure",
+      "manifestUrl": "https://subsource.strem.top/manifest.json",
+      "name": "SubSource"
+    },
+    {
+      "category": "subtitles",
+      "configureUrl": "https://subdl.strem.top/configure",
+      "manifestUrl": "https://subdl.strem.top/manifest.json",
+      "name": "SubDL"
+    },
+    {
+      "category": "subtitles",
+      "configureUrl": "https://submaker.elfhosted.com/configure",
+      "manifestUrl": "https://submaker.elfhosted.com/manifest.json",
+      "name": "SubMaker (ElfHosted)"
+    }
+  ],
+  "testIds": {
+    "movie": "tt15398776",
+    "series": "tt0944947:1:1"
+  },
+  "version": 1,
+  "pluginLanguages": [
+    "en",
+    "fr"
+  ]
+}

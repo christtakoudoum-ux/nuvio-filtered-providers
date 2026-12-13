@@ -1,0 +1,1 @@
+{"description":"Tests Nuvio/Stremio addon providers and serves only the working ones behind one stable manifest link.","engines":{"node":">=18"},"name":"nuvio-provider-filter","private":true,"scripts":{"check":"node src/check.mjs","start":"node src/server.mjs"},"type":"module","version":"1.0.0"}
