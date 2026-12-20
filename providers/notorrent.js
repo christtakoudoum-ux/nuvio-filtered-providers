@@ -1,0 +1,235 @@
+/**
+ * notorrent - Built from src/notorrent/
+ * Generated: 2026-07-11T13:16:02.979Z
+ */
+var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
+var __async = (__this, __arguments, generator) => {
+  return new Promise((resolve, reject) => {
+    var fulfilled = (value) => {
+      try {
+        step(generator.next(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var rejected = (value) => {
+      try {
+        step(generator.throw(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
+    step((generator = generator.apply(__this, __arguments)).next());
+  });
+};
+
+// src/notorrent/constants.js
+var NOTORRENT_API = "https://addon-osvh.onrender.com";
+var TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
+
+// src/notorrent/utils.js
+function getImdbId(tmdbId, mediaType) {
+  return __async(this, null, function* () {
+    var _a;
+    try {
+      const type = mediaType === "tv" ? "tv" : "movie";
+      const url = `https://api.themoviedb.org/3/${type}/${tmdbId}?api_key=${TMDB_API_KEY}&append_to_response=external_ids`;
+      const response = yield fetch(url);
+      if (!response.ok)
+        return null;
+      const data = yield response.json();
+      return ((_a = data.external_ids) == null ? void 0 : _a.imdb_id) || null;
+    } catch (e) {
+      console.error(`[NoTorrent] Failed obtaining IMDB mapping:`, e.message);
+      return null;
+    }
+  });
+}
+function cleanText(str) {
+  if (!str)
+    return "";
+  return str.replace(/[\u{1F300}-\u{1F9FF}]|[\u{2600}-\u{26FF}]/gu, "").trim();
+}
+function extractQuality(titleText) {
+  const raw = titleText || "";
+  const match = raw.match(/(\d{3,4}p)/);
+  if (match)
+    return match[0];
+  if (raw.toUpperCase().includes("FREE"))
+    return "Auto";
+  return "Unknown";
+}
+function generateM3u8(_0) {
+  return __async(this, arguments, function* (masterUrl, headers = {}) {
+    try {
+      console.log(`[NoTorrent] Parsing master m3u8: ${masterUrl}`);
+      const resp = yield fetch(masterUrl, { headers });
+      const text = (yield resp.text()).replace(/\r/g, "");
+      const baseUri = masterUrl.substring(0, masterUrl.lastIndexOf("/")) + "/";
+      const results = [];
+      const regex = /#EXT-X-STREAM-INF:.*?RESOLUTION=(\d+x\d+).*?\n([^\n]+)/g;
+      let match;
+      while ((match = regex.exec(text)) !== null) {
+        const height = parseInt(match[1].split("x")[1]);
+        if (height < 720)
+          continue;
+        const res = height + "p";
+        let url = match[2].trim();
+        if (!url.startsWith("http")) {
+          if (url.startsWith("/")) {
+            const root = new URL(masterUrl).origin;
+            url = root + url;
+          } else {
+            url = baseUri + url;
+          }
+        }
+        results.push({
+          quality: res,
+          url
+        });
+      }
+      return results;
+    } catch (err) {
+      console.warn(`[NoTorrent] Error parsing M3U8, returning empty.`, err);
+      return [];
+    }
+  });
+}
+
+// src/notorrent/index.js
+function getStreams(tmdbId, mediaType, season, episode) {
+  return __async(this, null, function* () {
+    var _a, _b, _c;
+    console.log(`[NoTorrent] Searching for ${mediaType} ${tmdbId}`);
+    const streams = [];
+    try {
+      const imdbId = yield getImdbId(tmdbId, mediaType);
+      if (!imdbId) {
+        console.warn(`[NoTorrent] Failed to map IMDB ID.`);
+        return [];
+      }
+      let apiUrl = `${NOTORRENT_API}/stream/movie/${imdbId}.json`;
+      if (mediaType === "tv" || season != null) {
+        apiUrl = `${NOTORRENT_API}/stream/series/${imdbId}:${season}:${episode}.json`;
+      }
+      const response = yield fetch(apiUrl);
+      if (!response.ok) {
+        console.warn(`[NoTorrent] API down or unreachable.`);
+        return [];
+      }
+      const data = yield response.json();
+      const rawList = data.streams || [];
+      for (const item of rawList) {
+        if (item.externalUrl || !item.url)
+          continue;
+        if (item.url.includes("github.com") || item.url.includes("googleusercontent"))
+          continue;
+        const rawTitle = item.title || "";
+        const cleanTitleString = cleanText(rawTitle);
+        const quality = extractQuality(cleanTitleString);
+        if (quality.toLowerCase().includes("p")) {
+          const h = parseInt(quality);
+          if (!isNaN(h) && h < 720)
+            continue;
+        }
+        let language = "Default";
+        const langMatch = cleanTitleString.match(/\(([^)]+)\)/);
+        if (langMatch) {
+          language = langMatch[1].charAt(0).toUpperCase() + langMatch[1].slice(1).toLowerCase();
+        }
+        const proxyHeaders = ((_b = (_a = item.behaviorHints) == null ? void 0 : _a.proxyHeaders) == null ? void 0 : _b.request) || {};
+        const headers = Object.assign({}, ((_c = item.behaviorHints) == null ? void 0 : _c.headers) || {}, proxyHeaders);
+        const nameParts = ["NoTorrent", language !== "Default" ? language : ""].filter((p) => p && p.trim() !== "");
+        const isM3u8 = item.url.includes(".m3u8");
+        streams.push({
+          name: nameParts.join(" \u2022 "),
+          title: isM3u8 ? "Auto" : quality,
+          url: item.url,
+          quality: isM3u8 ? "Auto" : quality,
+          type: isM3u8 ? "m3u8" : item.url.includes(".mp4") || item.url.includes(".mkv") ? "video" : null,
+          headers: Object.keys(headers).length > 0 ? headers : void 0,
+          provider: "notorrent"
+        });
+        if (isM3u8) {
+          try {
+            const extraStreams = yield generateM3u8(item.url, headers);
+            extraStreams.forEach((s) => {
+              streams.push({
+                name: nameParts.join(" \u2022 "),
+                title: s.quality,
+                url: s.url,
+                quality: s.quality,
+                type: "m3u8",
+                headers: Object.keys(headers).length > 0 ? headers : void 0,
+                provider: "notorrent"
+              });
+            });
+          } catch (e) {
+          }
+        }
+      }
+    } catch (e) {
+      console.error(`[NoTorrent] Fetch failed:`, e.message);
+    }
+    console.log(`[NoTorrent] Total results found: ${streams.length}`);
+    const seen = /* @__PURE__ */ new Set();
+    const uniqueStreams = [];
+    for (const s of streams) {
+      if (s.url && !seen.has(s.url)) {
+        seen.add(s.url);
+        uniqueStreams.push(s);
+      }
+    }
+    const _sortedStreams = uniqueStreams.map((s) => __spreadProps(__spreadValues({}, s), { quality: getSortedQuality(s.quality) }));
+    _sortedStreams.sort((a, b) => {
+      const countA = (a.quality.match(/\u200B/g) || []).length;
+      const countB = (b.quality.match(/\u200B/g) || []).length;
+      return countA - countB;
+    });
+    return _sortedStreams;
+  });
+}
+function getSortedQuality(quality) {
+  if (!quality)
+    return "Auto";
+  const q = quality.toLowerCase();
+  if (q.includes("auto")) {
+    return "Auto";
+  }
+  if (q.includes("2160") || q.includes("4k") || q.includes("uhd")) {
+    return "\u200B" + quality;
+  }
+  if (q.includes("1080") || q.includes("fhd")) {
+    return "\u200B\u200B" + quality;
+  }
+  if (q.includes("720") || q.includes("hd")) {
+    return "\u200B\u200B\u200B" + quality;
+  }
+  if (q.includes("480") || q.includes("sd")) {
+    return "\u200B\u200B\u200B\u200B" + quality;
+  }
+  if (q.includes("360")) {
+    return "\u200B\u200B\u200B\u200B\u200B" + quality;
+  }
+  return "\u200B\u200B\u200B\u200B" + quality;
+}
+module.exports = { getStreams };
