@@ -1,6 +1,6 @@
 {
   "name": "Christ Filtered Providers (EN/FR)",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "scrapers": [
     {
       "id": "4khdhub",
@@ -200,28 +200,6 @@
       "logo": "",
       "contentLanguage": [
         "tr",
-        "en"
-      ]
-    },
-    {
-      "id": "anizen",
-      "name": "AniZen",
-      "description": "AniZen stream provider",
-      "version": "1.0.0",
-      "author": "Chole Bhature",
-      "supportedTypes": [
-        "anime",
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/anizen.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "ja",
         "en"
       ]
     },
