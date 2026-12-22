@@ -1,6 +1,6 @@
 {
   "name": "Christ Filtered Providers (EN/FR)",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "scrapers": [
     {
       "id": "4khdhub",
@@ -299,6 +299,94 @@
         "tv"
       ],
       "version": "1.0.8"
+    },
+    {
+      "id": "7movies",
+      "name": "7Movies",
+      "description": "7movies.ac sources (VidLink + direct fallback) - direct MP4/HLS/MKV with subtitles",
+      "version": "1.0.7",
+      "author": "Anh Pham",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/7movies.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=7movies.ac&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "bingr",
+      "name": "⚡ Bingr Multi-Source",
+      "description": "Multi-source streaming provider for movies, TV shows, and anime aggregated from Bingr endpoints with multi-audio support",
+      "version": "2.1.0",
+      "author": "ModFlix Team",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/bingr.js",
+      "main": "providers/bingr.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://img.icons8.com/color/96/film-reel.png",
+      "contentLanguage": [
+        "en",
+        "ja",
+        "hi",
+        "multi"
+      ]
+    },
+    {
+      "id": "flixvision",
+      "name": "FlixVision",
+      "description": "Films et séries VF/VO via flixvision.xyz → API du lecteur Vidy (serveur Paris en français, Miami en VO, 480p→2160p).",
+      "version": "0.1.0",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/flixvision.js",
+      "enabled": true,
+      "logo": "https://flixvision.xyz/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "author": "Converted",
+      "contentLanguage": [
+        "en"
+      ],
+      "description": "PirateXPlay movies and shows",
+      "enabled": true,
+      "filename": "providers/piratexplay.js",
+      "id": "piratexplay",
+      "name": "PirateXPlay",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "version": "1.0.26"
     }
   ]
 }
